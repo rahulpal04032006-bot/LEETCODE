@@ -55,6 +55,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/rahulpal04032006-bot/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3110-score-of-a-string](https://github.com/rahulpal04032006-bot/LEETCODE/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/rahulpal04032006-bot/LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/rahulpal04032006-bot/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -243,6 +244,7 @@
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/rahulpal04032006-bot/LEETCODE/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/rahulpal04032006-bot/LEETCODE/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rahulpal04032006-bot/LEETCODE/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3884-first-matching-character-from-both-ends](https://github.com/rahulpal04032006-bot/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
