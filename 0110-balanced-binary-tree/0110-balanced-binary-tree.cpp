@@ -11,31 +11,33 @@
  */
 class Solution {
 public:
-int h1(TreeNode*lef){
-    if(lef == NULL){
+int h1(TreeNode* root1){
+    if(root1 == NULL){
         return 0;
     }
-    int l = h1(lef->left);
-    int r = h1(lef->right);
+    int l = h1(root1->left);
+    int r = h2(root1->right);
+
     return max(l,r)+1;
 }
-int h2(TreeNode*righ){
-    if(righ == NULL){
+int h2(TreeNode* root2){
+    if(root2 == NULL){
         return 0;
     }
-    int l = h1(righ->left);
-    int r = h1(righ->right);
-    return max(r,l)+1;
+    int l = h1(root2->left);
+    int r = h2(root2->right);
+
+    return max(l,r)+1;
 }
     bool isBalanced(TreeNode* root) {
         if(root == NULL){
             return true;
         }
-        TreeNode*lef = root->left;
-        TreeNode*righ = root->right;
-        int m = h1(lef);
-        int n = h2(righ);
-        if(abs(m-n)>1){
+        TreeNode* l = root->left;
+        TreeNode* r = root->right;
+        int m = h1(l);
+        int n = h2(r);
+        if(abs(m-n) > 1){
             return false;
         }
         return isBalanced(root->left) && isBalanced(root->right);
